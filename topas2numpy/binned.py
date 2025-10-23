@@ -83,9 +83,7 @@ class BinnedResult(object):
 
         header_str = ''
         with open(self.path) as f:
-            for line in f:
-                if line.startswith('#'):
-                    header_str += line
+            pass
         self._read_header(header_str)
 
         data = np.loadtxt(self.path, dtype=dtype, delimiter=',', unpack=True, ndmin=1)
