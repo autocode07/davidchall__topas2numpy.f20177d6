@@ -29,9 +29,14 @@ class BinnedDimension(object):
         return np.linspace(0.5*w, (N-0.5)*w, N)
 
     def __eq__(self, other):
-        if isinstance(other, self.__class__):
-            return self.__dict__ == other.__dict__
-        return False
+        """TODO: Implement this function"""
+        if not isinstance(other, BinnedDimension):
+            return False
+    
+        return (self.name == other.name and 
+                self.unit == other.unit and 
+                self.n_bins == other.n_bins and 
+                self.bin_width == other.bin_width)
 
     def __ne__(self, other):
         return not self.__eq__(other)
