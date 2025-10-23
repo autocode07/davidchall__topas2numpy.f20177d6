@@ -82,10 +82,6 @@ class BinnedResult(object):
         # Dimensions are iterated like x, y, z (so z changes fastest)
 
         header_str = ''
-        with open(self.path) as f:
-            for line in f:
-                if line.startswith('#'):
-                    header_str += line
         self._read_header(header_str)
 
         data = np.loadtxt(self.path, dtype=dtype, delimiter=',', unpack=True, ndmin=1)
