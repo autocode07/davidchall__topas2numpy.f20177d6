@@ -92,7 +92,7 @@ class BinnedResult(object):
 
         # separate data by statistic (neglecting bin columns when necessary)
         n_dim = len(self.dimensions)
-        data = {stat: data[n_dim+i] for i, stat in enumerate(self.statistics)}
+        data = {stat: data[n_dim + i] for i, stat in enumerate(self.statistics)}
 
         # reshape data according to binning
         data_shape = [dim.n_bins for dim in self.dimensions]
