@@ -37,7 +37,7 @@ class BinnedDimension(object):
         return not self.__eq__(other)
 
 
-class BinnedResult(object):
+class BinnedResult():
     """Result file containing output of a TOPAS scorer.
 
     Attributes:
