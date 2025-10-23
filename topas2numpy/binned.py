@@ -52,8 +52,6 @@ class BinnedResult(object):
         _, ext = os.path.splitext(self.path)
         if ext == '.bin':
             self._read_binary(dtype)
-        elif ext == '.csv':
-            self._read_ascii(dtype)
 
     def _read_binary(self, dtype):
         """Reads data and metadata from binary format."""
