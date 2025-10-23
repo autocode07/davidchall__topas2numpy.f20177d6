@@ -24,9 +24,8 @@ class BinnedDimension(object):
         self.bin_width = bin_width
 
     def get_bin_centers(self):
-        N = self.n_bins
-        w = self.bin_width
-        return np.linspace(0.5*w, (N-0.5)*w, N)
+        """TODO: Implement this function"""
+        return np.array([(i + 0.5) * self.bin_width for i in range(self.n_bins)])
 
     def __eq__(self, other):
         if isinstance(other, self.__class__):
